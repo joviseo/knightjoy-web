@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KnightJoy — a tiny knight dog for your desktop, built for AI coding sessions</title>
+    <meta
+      name="description"
+      content="Joy is a pixel puppy knight that lives on your desktop and reacts while Claude Code, Codex or Cursor works. Free waitlist — $6.90 early-bird at launch (regular $9.90)."
+    />
+    <meta name="theme-color" content="#0a0d1f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KnightJoy — a tiny knight dog for your desktop" />
+    <meta
+      property="og:description"
+      content="He puts on his helmet when your AI coding agent starts working. Free waitlist open — $6.90 early-bird at launch."
+    />
+    <meta property="og:image" content="./og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KnightJoy — a tiny knight dog for your desktop" />
+    <meta
+      name="twitter:description"
+      content="Reacts to Claude Code, Codex and Cursor. Free waitlist open — $6.90 early-bird at launch."
+    />
+    <meta name="twitter:image" content="./og-image.png" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="KnightJoy — back to top">
+          <svg class="brand-ico" viewBox="0 0 16 16" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="4" width="14" height="9" fill="#241b33" />
+            <rect x="2" y="5" width="12" height="7" fill="#eda961" />
+            <rect x="3" y="2" width="10" height="4" fill="#adc0d4" />
+            <rect x="4" y="1" width="8" height="2" fill="#eef5fb" />
+            <rect x="2" y="6" width="12" height="2" fill="#ffc64d" />
+            <rect x="4" y="9" width="2" height="2" fill="#1d1728" />
+            <rect x="10" y="9" width="2" height="2" fill="#1d1728" />
+            <rect x="7" y="11" width="2" height="1" fill="#1d1728" />
+            <rect x="7" y="0" width="2" height="2" fill="#dd484f" />
+          </svg>
+          <span class="brand-name">KNIGHTJOY</span>
+        </a>
+
+        <nav class="nav" aria-label="Main">
+          <a href="#live" data-i18n="nav.live">Live demo</a>
+          <a href="#tools" data-i18n="nav.tools">Works with</a>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language / 언어">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="ko" aria-pressed="false">KO</button>
+          </div>
+          <a
+            class="btn btn-gold btn-sm header-cta"
+            data-waitlist
+            href="https://buy.polar.sh/polar_cl_G2iauiTw5FvYXRfNBrB4Nmp02tDyLW8xvkdHD0FNy1w"
+            target="_blank"
+            rel="noopener"
+            data-i18n="nav.cta"
+            >Join waitlist</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============================== HERO ============================== -->
+      <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="badge"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="hero.badge">LAUNCH TARGET · JAN 7, 2027</span></p>
+            <h1 data-i18n="hero.h1">A tiny knight dog for your desktop — built for AI coding sessions.</h1>
+            <p class="lead" data-i18n="hero.lead">
+              Joy puts on his helmet when Claude Code, Codex, or Cursor starts working — ears up when it needs you, a
+              victory jump when it’s done. An optional one-line daily luck is there when you want it.
+            </p>
+            <div class="cta-row">
+              <a
+                class="btn btn-gold btn-lg"
+                data-waitlist
+                href="https://buy.polar.sh/polar_cl_G2iauiTw5FvYXRfNBrB4Nmp02tDyLW8xvkdHD0FNy1w"
+                target="_blank"
+                rel="noopener"
+                ><span data-i18n="hero.cta1">Join the free waitlist →</span></a
+              >
+              <a class="btn btn-ghost btn-lg" href="#live" data-i18n="hero.cta2">Meet Joy in action ↓</a>
+            </div>
+            <p class="price-line" data-i18n="hero.price">Launch target: Jan 7, 2027 · $6.90 early-bird ($9.90 regular)</p>
+            <p class="note-line"><span class="check" aria-hidden="true">✓</span><span data-i18n="hero.note">Free · $0 checkout · email only — no payment details</span></p>
+          </div>
+
+          <div class="hero-stage">
+            <div class="stage-card hero-card">
+              <div class="stage-bar">
+                <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="stage-title" data-i18n="hero.stageTitle">JOY.EXE — live pixel demo</span>
+                <span class="stage-tag" data-i18n="hero.stageAuto">Auto-play</span>
+              </div>
+              <div class="stage-scene hero-scene">
+                <div class="scene-floor" aria-hidden="true"></div>
+                <canvas
+                  id="joy-hero"
+                  class="joy-canvas"
+                  role="img"
+                  aria-label="Joy, a pixel-art puppy in a knight helmet and red cape, animated on a small stage"
+                ></canvas>
+                <div class="speech speech-hero" id="hero-bubble" aria-hidden="true">Guard duty! Waiting for your next task.</div>
+              </div>
+              <div class="stage-foot">
+                <span class="foot-hint" data-i18n="hero.stageHint">Click Joy to give a pat · his eyes follow your cursor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== LIVE PREVIEW ============================== -->
+      <section class="section live" id="live">
+        <div class="container">
+          <div class="section-head center">
+            <p class="kicker" data-i18n="live.kicker">LIVE PREVIEW</p>
+            <h2 data-i18n="live.h2">Press a state. Watch Joy react.</h2>
+            <p class="section-sub" data-i18n="live.sub">
+              These are the five moods Joy shows on your desktop — driven by your AI agent’s real status hooks.
+            </p>
+          </div>
+
+          <div class="stage-card live-card">
+            <div class="stage-bar">
+              <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="stage-title" data-i18n="live.stageTitle">JOY.EXE — press a state</span>
+              <span class="stage-status"><i class="led" id="live-led" aria-hidden="true"></i><span id="live-status">Idle</span></span>
+            </div>
+            <div class="stage-scene live-scene">
+              <div class="scene-floor" aria-hidden="true"></div>
+              <canvas
+                id="joy-live"
+                class="joy-canvas joy-canvas-lg"
+                role="img"
+                aria-label="Interactive pixel-art Joy the knight puppy — press a state button to change his mood"
+              ></canvas>
+              <div class="speech" id="live-bubble" aria-live="polite">Guard duty! Waiting for your next task.</div>
+            </div>
+            <div class="stage-controls">
+              <div class="state-buttons" role="group" aria-label="Joy states">
+                <button type="button" class="state-btn is-active" data-state="idle" aria-pressed="true">
+                  <i class="sw sw-idle" aria-hidden="true"></i><span data-i18n="btn.idle">Idle</span>
+                </button>
+                <button type="button" class="state-btn" data-state="thinking" aria-pressed="false">
+                  <i class="sw sw-thinking" aria-hidden="true"></i><span data-i18n="btn.thinking">Thinking</span>
+                </button>
+                <button type="button" class="state-btn" data-state="typing" aria-pressed="false">
+                  <i class="sw sw-typing" aria-hidden="true"></i><span data-i18n="btn.typing">Typing</span>
+                </button>
+                <button type="button" class="state-btn" data-state="done" aria-pressed="false">
+                  <i class="sw sw-done" aria-hidden="true"></i><span data-i18n="btn.done">Done!</span>
+                </button>
+                <button type="button" class="state-btn" data-state="luck" aria-pressed="false">
+                  <i class="sw sw-luck" aria-hidden="true"></i><span data-i18n="btn.luck">Daily Luck</span>
+                </button>
+              </div>
+              <ul class="live-hints">
+                <li><span class="hint-ico" aria-hidden="true">↖</span><span data-i18n="hint.eyes">Move your mouse — his eyes follow</span></li>
+                <li><span class="hint-ico" aria-hidden="true">♡</span><span data-i18n="hint.pat">Click Joy to give a pat</span></li>
+                <li><span class="hint-ico" aria-hidden="true">✦</span><span data-i18n="hint.hover">Hover over him — his tail wags faster</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== SUPPORTED AI TOOLS ============================== -->
+      <section class="section tools" id="tools">
+        <div class="container">
+          <div class="section-head center">
+            <p class="kicker" data-i18n="tools.kicker">WORKS WITH YOUR AGENT</p>
+            <h2 data-i18n="tools.h2">Hooks into the AI tools you already use.</h2>
+            <p class="section-sub" data-i18n="tools.sub">
+              KnightJoy listens to each tool’s official hooks — no screen scraping, no browser extension.
+            </p>
+          </div>
+
+          <div class="tool-badges">
+            <div class="tool-badge">
+              <span class="tool-ico" aria-hidden="true">▸_</span>
+              <div class="tool-text"><strong>Claude Code CLI</strong><span data-i18n="tools.hook">official hooks</span></div>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-ico" aria-hidden="true">~$</span>
+              <div class="tool-text"><strong>Codex CLI</strong><span data-i18n="tools.hook">official hooks</span></div>
+            </div>
+            <div class="tool-badge">
+              <span class="tool-ico" aria-hidden="true">◧</span>
+              <div class="tool-text"><strong>Cursor</strong><span data-i18n="tools.hook">official hooks</span></div>
+            </div>
+          </div>
+          <p class="tool-os"><span aria-hidden="true">▣</span> <span data-i18n="tools.os">Windows &amp; macOS</span></p>
+
+          <div class="map-card">
+            <h3 class="map-title" data-i18n="tools.mapTitle">Agent signal → Joy’s reaction</h3>
+            <ul class="map-list">
+              <li>
+                <span class="map-sig"><i class="sig sig-typing" aria-hidden="true"></i><span data-i18n="tools.m1a">Agent starts working</span></span>
+                <span class="map-arrow" aria-hidden="true">→</span>
+                <span class="map-react" data-i18n="tools.m1b">Helmet on — typing at his mini keyboard</span>
+              </li>
+              <li>
+                <span class="map-sig"><i class="sig sig-thinking" aria-hidden="true"></i><span data-i18n="tools.m2a">Waiting for your permission</span></span>
+                <span class="map-arrow" aria-hidden="true">→</span>
+                <span class="map-react" data-i18n="tools.m2b">Ears perked — “Permission needed!”</span>
+              </li>
+              <li>
+                <span class="map-sig"><i class="sig sig-done" aria-hidden="true"></i><span data-i18n="tools.m3a">Task finished</span></span>
+                <span class="map-arrow" aria-hidden="true">→</span>
+                <span class="map-react" data-i18n="tools.m3b">Victory jump &amp; cape flutter</span>
+              </li>
+              <li>
+                <span class="map-sig"><i class="sig sig-err" aria-hidden="true"></i><span data-i18n="tools.m4a">An error occurred</span></span>
+                <span class="map-arrow" aria-hidden="true">→</span>
+                <span class="map-react" data-i18n="tools.m4b">Sweat drop — “Something went wrong”</span>
+              </li>
+            </ul>
+          </div>
+
+          <p class="disclaimer" data-i18n="tools.disclaimer">
+            KnightJoy is an independent product. Not affiliated with or endorsed by Anthropic, OpenAI, or Cursor.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================== FEATURES ============================== -->
+      <section class="section features" id="features">
+        <div class="container">
+          <div class="section-head center">
+            <p class="kicker" data-i18n="feat.kicker">WHAT JOY DOES</p>
+            <h2 data-i18n="feat.h2">Small dog. Serious knight.</h2>
+            <p class="section-sub" data-i18n="feat.sub">
+              Six things you get on day one — and everything except Daily Luck works offline.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="3" y="2" width="10" height="4" fill="#adc0d4" />
+                  <rect x="4" y="1" width="8" height="2" fill="#eef5fb" />
+                  <rect x="2" y="6" width="12" height="2" fill="#ffc64d" />
+                  <rect x="2" y="8" width="12" height="6" fill="#adc0d4" />
+                  <rect x="6" y="8" width="4" height="1" fill="#241b33" />
+                  <rect x="5" y="10" width="2" height="2" fill="#1d1728" />
+                  <rect x="9" y="10" width="2" height="2" fill="#1d1728" />
+                  <rect x="7" y="0" width="2" height="2" fill="#dd484f" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat1.t">Reacts to your AI agent</h3>
+              <p data-i18n="feat1.d">
+                Helmet on when work starts, ears up when your permission is needed, a victory jump when it’s done, a
+                sweat drop on error — straight from the tool’s official hooks.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="2" y="1" width="12" height="9" fill="#ffc64d" />
+                  <rect x="3" y="5" width="10" height="5" fill="#ffc64d" />
+                  <rect x="4" y="10" width="8" height="2" fill="#ffc64d" />
+                  <rect x="6" y="12" width="4" height="2" fill="#ffc64d" />
+                  <rect x="7" y="14" width="2" height="1" fill="#c98a22" />
+                  <rect x="3" y="2" width="10" height="4" fill="#4472d8" />
+                  <rect x="4" y="5" width="8" height="4" fill="#4472d8" />
+                  <rect x="5" y="9" width="6" height="2" fill="#4472d8" />
+                  <rect x="7" y="11" width="2" height="2" fill="#4472d8" />
+                  <rect x="7" y="4" width="2" height="5" fill="#eef5fb" />
+                  <rect x="5" y="6" width="6" height="1" fill="#eef5fb" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat2.t">Knight armor &amp; skins</h3>
+              <p data-i18n="feat2.d">
+                Joy’s knight helmet, crimson cape and shield are the default. Hanbok, seasonal and cyber skin packs are
+                on the way.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="7" y="1" width="2" height="4" fill="#ffc64d" />
+                  <rect x="7" y="11" width="2" height="4" fill="#ffc64d" />
+                  <rect x="1" y="7" width="4" height="2" fill="#ffc64d" />
+                  <rect x="11" y="7" width="4" height="2" fill="#ffc64d" />
+                  <rect x="4" y="4" width="8" height="8" fill="#ffc64d" />
+                  <rect x="6" y="6" width="4" height="4" fill="#fff3c9" />
+                  <rect x="2" y="2" width="2" height="2" fill="#ffe08a" />
+                  <rect x="12" y="2" width="2" height="2" fill="#ffe08a" />
+                  <rect x="2" y="12" width="2" height="2" fill="#ffe08a" />
+                  <rect x="12" y="12" width="2" height="2" fill="#ffe08a" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat3.t">Optional Daily Luck</h3>
+              <p>
+                <span data-i18n="feat3.d"
+                  >A one-line fortune with a lucky color and number, Korean Saju inspired — for fun, not advice. Off
+                  unless you turn it on. Curious about a deeper reading? </span
+                ><a class="inline-link" href="https://sa-ju.co.kr" target="_blank" rel="noopener" data-i18n="feat3.link"
+                  >sa-ju.co.kr ↗</a
+                >
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="3" y="3" width="10" height="10" fill="#eef5fb" />
+                  <rect x="4" y="4" width="8" height="8" fill="#1a2036" />
+                  <rect x="7" y="2" width="2" height="2" fill="#ffc64d" />
+                  <rect x="7" y="5" width="1" height="4" fill="#ffc64d" />
+                  <rect x="8" y="8" width="3" height="1" fill="#ffc64d" />
+                  <rect x="6" y="14" width="4" height="1" fill="#6f87a0" />
+                  <rect x="4" y="12" width="2" height="2" fill="#6f87a0" />
+                  <rect x="10" y="12" width="2" height="2" fill="#6f87a0" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat4.t">Pomodoro &amp; stretch breaks</h3>
+              <p data-i18n="feat4.d">
+                A gentle focus timer that follows your agent’s session, plus a nudge to stretch when you’ve been
+                heads-down too long.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="4" y="7" width="8" height="7" fill="#ffc64d" />
+                  <rect x="5" y="4" width="6" height="3" fill="#ffc64d" />
+                  <rect x="6" y="3" width="4" height="1" fill="#ffc64d" />
+                  <rect x="6" y="4" width="4" height="3" fill="#1a2036" />
+                  <rect x="7" y="8" width="2" height="3" fill="#1a2036" />
+                  <rect x="7" y="12" width="2" height="1" fill="#1a2036" />
+                  <rect x="2" y="2" width="1" height="12" fill="#6f87a0" />
+                  <rect x="3" y="13" width="12" height="1" fill="#6f87a0" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat5.t">Privacy first — no telemetry</h3>
+              <p data-i18n="feat5.d">
+                No account, no server, no analytics. Hooks talk to the app over localhost only, and your birth date (if
+                you add one) never leaves your device.
+              </p>
+            </article>
+
+            <article class="feature-card">
+              <span class="feature-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+                  <rect x="2" y="6" width="5" height="5" fill="#ffc64d" />
+                  <rect x="3" y="7" width="2" height="2" fill="#1a2036" />
+                  <rect x="7" y="7" width="6" height="2" fill="#ffc64d" />
+                  <rect x="11" y="9" width="2" height="4" fill="#ffc64d" />
+                  <rect x="9" y="12" width="2" height="1" fill="#c98a22" />
+                  <rect x="12" y="2" width="2" height="4" fill="#eef5fb" />
+                  <rect x="11" y="3" width="4" height="2" fill="#eef5fb" />
+                </svg>
+              </span>
+              <h3 data-i18n="feat6.t">One-time payment, all your devices</h3>
+              <p data-i18n="feat6.d">
+                Lifetime license for the app and all updates. Activate on your devices with one Polar license key — no
+                subscription.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== PRICING ============================== -->
+      <section class="section pricing" id="pricing">
+        <div class="container">
+          <div class="section-head center">
+            <p class="kicker" data-i18n="price.kicker">PRICING</p>
+            <h2 data-i18n="price.h2">Simple launch pricing.</h2>
+            <p class="section-sub" data-i18n="price.sub">
+              One-time payments in USD. The waitlist unlocks the Early-Bird price on launch day — today only the free
+              waitlist is open.
+            </p>
+          </div>
+
+          <div class="price-grid">
+            <article class="price-card is-featured">
+              <span class="ribbon" data-i18n="p1.tag">WAITLIST</span>
+              <h3 class="price-name" data-i18n="p1.name">Early-Bird License</h3>
+              <p class="price-amount"><span class="price-was" data-i18n="p1.was">$9.90</span><span class="price-now">$6.90</span></p>
+              <p class="price-note" data-i18n="p1.note">Regular price $9.90 after launch · 7-day free trial at launch</p>
+              <ul class="price-list">
+                <li data-i18n="p1.f1">Full app, every feature</li>
+                <li data-i18n="p1.f2">Knight base skin (helmet, cape, shield)</li>
+                <li data-i18n="p1.f3">Lifetime updates</li>
+                <li data-i18n="p1.f4">Windows &amp; macOS</li>
+                <li data-i18n="p1.f5">Optional Daily Luck included</li>
+              </ul>
+              <a
+                class="btn btn-gold btn-block"
+                data-waitlist
+                href="https://buy.polar.sh/polar_cl_G2iauiTw5FvYXRfNBrB4Nmp02tDyLW8xvkdHD0FNy1w"
+                target="_blank"
+                rel="noopener"
+                data-i18n="p1.btn"
+                >Join the free waitlist →</a
+              >
+            </article>
+
+            <article class="price-card">
+              <h3 class="price-name" data-i18n="p2.name">Skin Pack</h3>
+              <p class="price-amount"><span class="price-now">$4.90</span></p>
+              <p class="price-note" data-i18n="p2.desc">Themed skins for Joy — hanbok, winter and cyber sets.</p>
+              <button type="button" class="btn btn-disabled btn-block" disabled data-i18n="p2.btn">Coming after launch</button>
+            </article>
+
+            <article class="price-card">
+              <span class="ribbon ribbon-soft" data-i18n="p3.tag">BEST VALUE</span>
+              <h3 class="price-name" data-i18n="p3.name">Bundle</h3>
+              <p class="price-amount"><span class="price-now">$10.90</span></p>
+              <p class="price-note" data-i18n="p3.desc">App + Skin Pack — save $0.90.</p>
+              <button type="button" class="btn btn-disabled btn-block" disabled data-i18n="p3.btn">Coming after launch</button>
+            </article>
+          </div>
+
+          <p class="price-fine" data-i18n="price.fine">
+            All prices in USD, one-time. A launch-week discount code (KNIGHT20 · 20% off for 72 hours) is planned.
+            Waitlist members hear first.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================== FAQ ============================== -->
+      <section class="section faq" id="faq">
+        <div class="container narrow">
+          <div class="section-head center">
+            <p class="kicker" data-i18n="faq.kicker">FAQ</p>
+            <h2 data-i18n="faq.h2">Questions, answered.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary><span data-i18n="faq.q1">When is KnightJoy launching?</span><i aria-hidden="true"></i></summary>
+              <p data-i18n="faq.a1">Target: January 7, 2027. The waitlist hears first — we’ll email the launch link on launch day.</p>
+            </details>
+            <details class="faq-item">
+              <summary><span data-i18n="faq.q2">How do I join the waitlist? Does it cost anything?</span><i aria-hidden="true"></i></summary>
+              <p data-i18n="faq.a2">
+                Click “Join the free waitlist” and complete the $0 Polar checkout with your email — you’re in. No payment
+                details are needed. You’ll get the Early-Bird price ($6.90 instead of $9.90) when Joy launches.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary><span data-i18n="faq.q3">Which AI tools and systems does it support?</span><i aria-hidden="true"></i></summary>
+              <p data-i18n="faq.a3">
+                Claude Code CLI, Codex CLI and Cursor through their official hooks, on Windows and macOS. KnightJoy is an
+                independent product, not affiliated with Anthropic, OpenAI, or Cursor.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary><span data-i18n="faq.q4">Is my data private? Is Daily Luck a “real” reading?</span><i aria-hidden="true"></i></summary>
+              <p data-i18n="faq.a4">
+                No account, no telemetry, no server — everything stays on your device, and hooks only pass work status
+                over localhost. Daily Luck is an optional, for-fun feature inspired by Korean Saju; it is not financial,
+                medical, or professional advice.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="KnightJoy — back to top">
+            <svg class="brand-ico" viewBox="0 0 16 16" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="1" y="4" width="14" height="9" fill="#241b33" />
+              <rect x="2" y="5" width="12" height="7" fill="#eda961" />
+              <rect x="3" y="2" width="10" height="4" fill="#adc0d4" />
+              <rect x="4" y="1" width="8" height="2" fill="#eef5fb" />
+              <rect x="2" y="6" width="12" height="2" fill="#ffc64d" />
+              <rect x="4" y="9" width="2" height="2" fill="#1d1728" />
+              <rect x="10" y="9" width="2" height="2" fill="#1d1728" />
+              <rect x="7" y="11" width="2" height="1" fill="#1d1728" />
+              <rect x="7" y="0" width="2" height="2" fill="#dd484f" />
+            </svg>
+            <span class="brand-name">KNIGHTJOY</span>
+          </a>
+          <p class="footer-tag" data-i18n="footer.tag">A tiny knight dog for your desktop.</p>
+        </div>
+        <p class="footer-made">
+          <span data-i18n="footer.made">Made by Joviseo · </span
+          ><a class="inline-link" href="https://joviseo.vercel.app" target="_blank" rel="noopener" data-i18n="footer.link">joviseo.vercel.app</a>
+        </p>
+        <p class="footer-disc" data-i18n="footer.disclaimer">
+          Independent product — not affiliated with Anthropic, OpenAI, or Cursor. Claude Code, Codex and Cursor are
+          trademarks of their respective owners.
+        </p>
+        <p class="footer-rights" data-i18n="footer.rights">© 2027 KnightJoy · joy-desk-pet</p>
+      </div>
+    </footer>
+  </body>
+</html>
